@@ -2,16 +2,15 @@
 
 > 🎓 **计算机毕业设计 · 农产品自主供销小程序--论文**
 >
-> 本仓库只放**项目介绍 + 运行截图**（截图是站点带水印的原图，存在仓库 `images/` 里）。
+> 本仓库只放**项目介绍 + 运行截图**（截图存放在仓库 `images/` 目录）。
 >
-> 👉 **完整可运行源码 / 数据库脚本 / 部署文档：[点我获取](https://geekcode.top/archives/%E5%86%9C%E4%BA%A7%E5%93%81%E8%87%AA%E4%B8%BB%E4%BE%9B%E9%94%80%E5%B0%8F%E7%A8%8B%E5%BA%8F-%E8%AE%BA%E6%96%87?utm_source=github)**
+> 👉 **完整可运行源码 / 数据库脚本 / 部署文档：请加微信 ir9372 获取**
 >
-> 💬 咨询微信：**ir9372**　|　🌐 更多项目：[极客代码 geekcode.top](https://geekcode.top/?utm_source=github)
+> 💬 咨询微信：**ir9372**（备注：项目名）
 >
-> 📌 项目详情页：<https://geekcode.top/archives/%E5%86%9C%E4%BA%A7%E5%93%81%E8%87%AA%E4%B8%BB%E4%BE%9B%E9%94%80%E5%B0%8F%E7%A8%8B%E5%BA%8F-%E8%AE%BA%E6%96%87?utm_source=github>
+> 📌 更多项目欢迎加微信咨询
 
-
-<table><td width="230" align="center"><a href="https://geekcode.top/?utm_source=github"><img src="images/37.jpg" alt="微信名片" width="220"></a><br><b>扫码加微信 ir9372</b></td><td valign="middle">📦 源码 = 项目介绍 + 全部运行截图 + 数据库 + 部署文档<br>👉 点上方任意截图，直接跳到 <b>极客代码 geekcode.top</b> 详情页</td></table>
+<table><td width="230" align="center"><img src="images/37.jpg" alt="微信名片" width="220"><br><b>扫码加微信 ir9372</b></td><td valign="middle">📦 源码 = 项目介绍 + 全部运行截图 + 数据库 + 部署文档<br>👉 需要源码 / 部署 / 答疑，请扫码或搜索微信号 <b>ir9372</b></td></table>
 
 ---
 
@@ -21,7 +20,7 @@
 <h2>技术架构</h2>
 <h3>1. 总体架构设计</h3>
 <p>系统采用经典的 B/S 架构与移动端混合开发模式，分为表现层、业务逻辑层、持久层和数据存储层。</p>
-<p><a href="https://geekcode.top/archives/%E5%86%9C%E4%BA%A7%E5%93%81%E8%87%AA%E4%B8%BB%E4%BE%9B%E9%94%80%E5%B0%8F%E7%A8%8B%E5%BA%8F-%E8%AE%BA%E6%96%87?utm_source=github" title="查看完整源码"><img src="images/01.jpg" alt="架构图"></a></p>
+<p><img src="images/01.jpg" alt="架构图"></p>
 <h3>2. 后端技术选型</h3>
 <ul>
 <li><strong>核心框架</strong>：采用 Spring Boot 作为基础开发框架，利用其自动配置特性简化开发流程。依赖模块包括 <code>spring-core</code>, <code>spring-context</code>, <code>spring-web</code>, <code>spring-webmvc</code> 等，确保 RESTful API 的高效响应。</li>
@@ -208,56 +207,56 @@
 <h2>六、功能模块截图</h2>
 <h3>前台用户端</h3>
 <h4>前台首页框架</h4>
-<p><a href="https://geekcode.top/archives/%E5%86%9C%E4%BA%A7%E5%93%81%E8%87%AA%E4%B8%BB%E4%BE%9B%E9%94%80%E5%B0%8F%E7%A8%8B%E5%BA%8F-%E8%AE%BA%E6%96%87?utm_source=github" title="查看完整源码"><img src="images/02.jpg" alt="前台首页框架"></a></p>
+<p><img src="images/02.jpg" alt="前台首页框架"></p>
 <h3>微信小程序用户端</h3>
 <div>
-<figure><a href="https://geekcode.top/archives/%E5%86%9C%E4%BA%A7%E5%93%81%E8%87%AA%E4%B8%BB%E4%BE%9B%E9%94%80%E5%B0%8F%E7%A8%8B%E5%BA%8F-%E8%AE%BA%E6%96%87?utm_source=github" title="查看完整源码"><img src="images/03.jpg" alt="小程序-登录"></a><figcaption>小程序-登录</figcaption></figure>
-<figure><a href="https://geekcode.top/archives/%E5%86%9C%E4%BA%A7%E5%93%81%E8%87%AA%E4%B8%BB%E4%BE%9B%E9%94%80%E5%B0%8F%E7%A8%8B%E5%BA%8F-%E8%AE%BA%E6%96%87?utm_source=github" title="查看完整源码"><img src="images/04.jpg" alt="小程序-个人信息"></a><figcaption>小程序-个人信息</figcaption></figure>
-<figure><a href="https://geekcode.top/archives/%E5%86%9C%E4%BA%A7%E5%93%81%E8%87%AA%E4%B8%BB%E4%BE%9B%E9%94%80%E5%B0%8F%E7%A8%8B%E5%BA%8F-%E8%AE%BA%E6%96%87?utm_source=github" title="查看完整源码"><img src="images/05.jpg" alt="小程序-购物车"></a><figcaption>小程序-购物车</figcaption></figure>
-<figure><a href="https://geekcode.top/archives/%E5%86%9C%E4%BA%A7%E5%93%81%E8%87%AA%E4%B8%BB%E4%BE%9B%E9%94%80%E5%B0%8F%E7%A8%8B%E5%BA%8F-%E8%AE%BA%E6%96%87?utm_source=github" title="查看完整源码"><img src="images/06.jpg" alt="小程序-农产品"></a><figcaption>小程序-农产品</figcaption></figure>
-<figure><a href="https://geekcode.top/archives/%E5%86%9C%E4%BA%A7%E5%93%81%E8%87%AA%E4%B8%BB%E4%BE%9B%E9%94%80%E5%B0%8F%E7%A8%8B%E5%BA%8F-%E8%AE%BA%E6%96%87?utm_source=github" title="查看完整源码"><img src="images/07.jpg" alt="小程序-农产品详情"></a><figcaption>小程序-农产品详情</figcaption></figure>
-<figure><a href="https://geekcode.top/archives/%E5%86%9C%E4%BA%A7%E5%93%81%E8%87%AA%E4%B8%BB%E4%BE%9B%E9%94%80%E5%B0%8F%E7%A8%8B%E5%BA%8F-%E8%AE%BA%E6%96%87?utm_source=github" title="查看完整源码"><img src="images/08.jpg" alt="小程序-确认订单"></a><figcaption>小程序-确认订单</figcaption></figure>
-<figure><a href="https://geekcode.top/archives/%E5%86%9C%E4%BA%A7%E5%93%81%E8%87%AA%E4%B8%BB%E4%BE%9B%E9%94%80%E5%B0%8F%E7%A8%8B%E5%BA%8F-%E8%AE%BA%E6%96%87?utm_source=github" title="查看完整源码"><img src="images/09.jpg" alt="小程序-收货地址"></a><figcaption>小程序-收货地址</figcaption></figure>
-<figure><a href="https://geekcode.top/archives/%E5%86%9C%E4%BA%A7%E5%93%81%E8%87%AA%E4%B8%BB%E4%BE%9B%E9%94%80%E5%B0%8F%E7%A8%8B%E5%BA%8F-%E8%AE%BA%E6%96%87?utm_source=github" title="查看完整源码"><img src="images/10.jpg" alt="小程序-收货地址详情"></a><figcaption>小程序-收货地址详情</figcaption></figure>
-<figure><a href="https://geekcode.top/archives/%E5%86%9C%E4%BA%A7%E5%93%81%E8%87%AA%E4%B8%BB%E4%BE%9B%E9%94%80%E5%B0%8F%E7%A8%8B%E5%BA%8F-%E8%AE%BA%E6%96%87?utm_source=github" title="查看完整源码"><img src="images/11.jpg" alt="小程序-首页"></a><figcaption>小程序-首页</figcaption></figure>
-<figure><a href="https://geekcode.top/archives/%E5%86%9C%E4%BA%A7%E5%93%81%E8%87%AA%E4%B8%BB%E4%BE%9B%E9%94%80%E5%B0%8F%E7%A8%8B%E5%BA%8F-%E8%AE%BA%E6%96%87?utm_source=github" title="查看完整源码"><img src="images/12.jpg" alt="小程序-忘记密码"></a><figcaption>小程序-忘记密码</figcaption></figure>
-<figure><a href="https://geekcode.top/archives/%E5%86%9C%E4%BA%A7%E5%93%81%E8%87%AA%E4%B8%BB%E4%BE%9B%E9%94%80%E5%B0%8F%E7%A8%8B%E5%BA%8F-%E8%AE%BA%E6%96%87?utm_source=github" title="查看完整源码"><img src="images/13.jpg" alt="小程序-我的"></a><figcaption>小程序-我的</figcaption></figure>
-<figure><a href="https://geekcode.top/archives/%E5%86%9C%E4%BA%A7%E5%93%81%E8%87%AA%E4%B8%BB%E4%BE%9B%E9%94%80%E5%B0%8F%E7%A8%8B%E5%BA%8F-%E8%AE%BA%E6%96%87?utm_source=github" title="查看完整源码"><img src="images/14.jpg" alt="小程序-我的订单"></a><figcaption>小程序-我的订单</figcaption></figure>
-<figure><a href="https://geekcode.top/archives/%E5%86%9C%E4%BA%A7%E5%93%81%E8%87%AA%E4%B8%BB%E4%BE%9B%E9%94%80%E5%B0%8F%E7%A8%8B%E5%BA%8F-%E8%AE%BA%E6%96%87?utm_source=github" title="查看完整源码"><img src="images/15.jpg" alt="小程序-我的订单logistics"></a><figcaption>小程序-我的订单logistics</figcaption></figure>
-<figure><a href="https://geekcode.top/archives/%E5%86%9C%E4%BA%A7%E5%93%81%E8%87%AA%E4%B8%BB%E4%BE%9B%E9%94%80%E5%B0%8F%E7%A8%8B%E5%BA%8F-%E8%AE%BA%E6%96%87?utm_source=github" title="查看完整源码"><img src="images/16.jpg" alt="小程序-我的收藏列表"></a><figcaption>小程序-我的收藏列表</figcaption></figure>
-<figure><a href="https://geekcode.top/archives/%E5%86%9C%E4%BA%A7%E5%93%81%E8%87%AA%E4%B8%BB%E4%BE%9B%E9%94%80%E5%B0%8F%E7%A8%8B%E5%BA%8F-%E8%AE%BA%E6%96%87?utm_source=github" title="查看完整源码"><img src="images/17.jpg" alt="小程序-账户充值payconfirm"></a><figcaption>小程序-账户充值payconfirm</figcaption></figure>
-<figure><a href="https://geekcode.top/archives/%E5%86%9C%E4%BA%A7%E5%93%81%E8%87%AA%E4%B8%BB%E4%BE%9B%E9%94%80%E5%B0%8F%E7%A8%8B%E5%BA%8F-%E8%AE%BA%E6%96%87?utm_source=github" title="查看完整源码"><img src="images/18.jpg" alt="小程序-注册"></a><figcaption>小程序-注册</figcaption></figure>
-<figure><a href="https://geekcode.top/archives/%E5%86%9C%E4%BA%A7%E5%93%81%E8%87%AA%E4%B8%BB%E4%BE%9B%E9%94%80%E5%B0%8F%E7%A8%8B%E5%BA%8F-%E8%AE%BA%E6%96%87?utm_source=github" title="查看完整源码"><img src="images/19.jpg" alt="小程序-咨询回复列表"></a><figcaption>小程序-咨询回复列表</figcaption></figure>
-<figure><a href="https://geekcode.top/archives/%E5%86%9C%E4%BA%A7%E5%93%81%E8%87%AA%E4%B8%BB%E4%BE%9B%E9%94%80%E5%B0%8F%E7%A8%8B%E5%BA%8F-%E8%AE%BA%E6%96%87?utm_source=github" title="查看完整源码"><img src="images/20.jpg" alt="小程序-咨询回复详情"></a><figcaption>小程序-咨询回复详情</figcaption></figure>
-<figure><a href="https://geekcode.top/archives/%E5%86%9C%E4%BA%A7%E5%93%81%E8%87%AA%E4%B8%BB%E4%BE%9B%E9%94%80%E5%B0%8F%E7%A8%8B%E5%BA%8F-%E8%AE%BA%E6%96%87?utm_source=github" title="查看完整源码"><img src="images/21.jpg" alt="小程序-咨询信息列表"></a><figcaption>小程序-咨询信息列表</figcaption></figure>
-<figure><a href="https://geekcode.top/archives/%E5%86%9C%E4%BA%A7%E5%93%81%E8%87%AA%E4%B8%BB%E4%BE%9B%E9%94%80%E5%B0%8F%E7%A8%8B%E5%BA%8F-%E8%AE%BA%E6%96%87?utm_source=github" title="查看完整源码"><img src="images/22.jpg" alt="小程序-咨询信息详情"></a><figcaption>小程序-咨询信息详情</figcaption></figure>
+<figure><img src="images/03.jpg" alt="小程序-登录"><figcaption>小程序-登录</figcaption></figure>
+<figure><img src="images/04.jpg" alt="小程序-个人信息"><figcaption>小程序-个人信息</figcaption></figure>
+<figure><img src="images/05.jpg" alt="小程序-购物车"><figcaption>小程序-购物车</figcaption></figure>
+<figure><img src="images/06.jpg" alt="小程序-农产品"><figcaption>小程序-农产品</figcaption></figure>
+<figure><img src="images/07.jpg" alt="小程序-农产品详情"><figcaption>小程序-农产品详情</figcaption></figure>
+<figure><img src="images/08.jpg" alt="小程序-确认订单"><figcaption>小程序-确认订单</figcaption></figure>
+<figure><img src="images/09.jpg" alt="小程序-收货地址"><figcaption>小程序-收货地址</figcaption></figure>
+<figure><img src="images/10.jpg" alt="小程序-收货地址详情"><figcaption>小程序-收货地址详情</figcaption></figure>
+<figure><img src="images/11.jpg" alt="小程序-首页"><figcaption>小程序-首页</figcaption></figure>
+<figure><img src="images/12.jpg" alt="小程序-忘记密码"><figcaption>小程序-忘记密码</figcaption></figure>
+<figure><img src="images/13.jpg" alt="小程序-我的"><figcaption>小程序-我的</figcaption></figure>
+<figure><img src="images/14.jpg" alt="小程序-我的订单"><figcaption>小程序-我的订单</figcaption></figure>
+<figure><img src="images/15.jpg" alt="小程序-我的订单logistics"><figcaption>小程序-我的订单logistics</figcaption></figure>
+<figure><img src="images/16.jpg" alt="小程序-我的收藏列表"><figcaption>小程序-我的收藏列表</figcaption></figure>
+<figure><img src="images/17.jpg" alt="小程序-账户充值payconfirm"><figcaption>小程序-账户充值payconfirm</figcaption></figure>
+<figure><img src="images/18.jpg" alt="小程序-注册"><figcaption>小程序-注册</figcaption></figure>
+<figure><img src="images/19.jpg" alt="小程序-咨询回复列表"><figcaption>小程序-咨询回复列表</figcaption></figure>
+<figure><img src="images/20.jpg" alt="小程序-咨询回复详情"><figcaption>小程序-咨询回复详情</figcaption></figure>
+<figure><img src="images/21.jpg" alt="小程序-咨询信息列表"><figcaption>小程序-咨询信息列表</figcaption></figure>
+<figure><img src="images/22.jpg" alt="小程序-咨询信息详情"><figcaption>小程序-咨询信息详情</figcaption></figure>
 </div>
 <h3>微信小程序管理端</h3>
 <div>
-<figure><a href="https://geekcode.top/archives/%E5%86%9C%E4%BA%A7%E5%93%81%E8%87%AA%E4%B8%BB%E4%BE%9B%E9%94%80%E5%B0%8F%E7%A8%8B%E5%BA%8F-%E8%AE%BA%E6%96%87?utm_source=github" title="查看完整源码"><img src="images/23.jpg" alt="小程序-管理端-产品分类列表"></a><figcaption>小程序-管理端-产品分类列表</figcaption></figure>
-<figure><a href="https://geekcode.top/archives/%E5%86%9C%E4%BA%A7%E5%93%81%E8%87%AA%E4%B8%BB%E4%BE%9B%E9%94%80%E5%B0%8F%E7%A8%8B%E5%BA%8F-%E8%AE%BA%E6%96%87?utm_source=github" title="查看完整源码"><img src="images/24.jpg" alt="小程序-管理端-农产品资讯列表"></a><figcaption>小程序-管理端-农产品资讯列表</figcaption></figure>
-<figure><a href="https://geekcode.top/archives/%E5%86%9C%E4%BA%A7%E5%93%81%E8%87%AA%E4%B8%BB%E4%BE%9B%E9%94%80%E5%B0%8F%E7%A8%8B%E5%BA%8F-%E8%AE%BA%E6%96%87?utm_source=github" title="查看完整源码"><img src="images/25.jpg" alt="小程序-管理端-农户列表"></a><figcaption>小程序-管理端-农户列表</figcaption></figure>
-<figure><a href="https://geekcode.top/archives/%E5%86%9C%E4%BA%A7%E5%93%81%E8%87%AA%E4%B8%BB%E4%BE%9B%E9%94%80%E5%B0%8F%E7%A8%8B%E5%BA%8F-%E8%AE%BA%E6%96%87?utm_source=github" title="查看完整源码"><img src="images/26.jpg" alt="小程序-管理端-农户详情"></a><figcaption>小程序-管理端-农户详情</figcaption></figure>
-<figure><a href="https://geekcode.top/archives/%E5%86%9C%E4%BA%A7%E5%93%81%E8%87%AA%E4%B8%BB%E4%BE%9B%E9%94%80%E5%B0%8F%E7%A8%8B%E5%BA%8F-%E8%AE%BA%E6%96%87?utm_source=github" title="查看完整源码"><img src="images/27.jpg" alt="小程序-管理端-用户列表"></a><figcaption>小程序-管理端-用户列表</figcaption></figure>
-<figure><a href="https://geekcode.top/archives/%E5%86%9C%E4%BA%A7%E5%93%81%E8%87%AA%E4%B8%BB%E4%BE%9B%E9%94%80%E5%B0%8F%E7%A8%8B%E5%BA%8F-%E8%AE%BA%E6%96%87?utm_source=github" title="查看完整源码"><img src="images/28.jpg" alt="小程序-管理端-用户详情"></a><figcaption>小程序-管理端-用户详情</figcaption></figure>
+<figure><img src="images/23.jpg" alt="小程序-管理端-产品分类列表"><figcaption>小程序-管理端-产品分类列表</figcaption></figure>
+<figure><img src="images/24.jpg" alt="小程序-管理端-农产品资讯列表"><figcaption>小程序-管理端-农产品资讯列表</figcaption></figure>
+<figure><img src="images/25.jpg" alt="小程序-管理端-农户列表"><figcaption>小程序-管理端-农户列表</figcaption></figure>
+<figure><img src="images/26.jpg" alt="小程序-管理端-农户详情"><figcaption>小程序-管理端-农户详情</figcaption></figure>
+<figure><img src="images/27.jpg" alt="小程序-管理端-用户列表"><figcaption>小程序-管理端-用户列表</figcaption></figure>
+<figure><img src="images/28.jpg" alt="小程序-管理端-用户详情"><figcaption>小程序-管理端-用户详情</figcaption></figure>
 </div>
 <h3>后台管理端</h3>
 <h4>后台-产品分类</h4>
-<p><a href="https://geekcode.top/archives/%E5%86%9C%E4%BA%A7%E5%93%81%E8%87%AA%E4%B8%BB%E4%BE%9B%E9%94%80%E5%B0%8F%E7%A8%8B%E5%BA%8F-%E8%AE%BA%E6%96%87?utm_source=github" title="查看完整源码"><img src="images/29.jpg" alt="后台-产品分类"></a></p>
+<p><img src="images/29.jpg" alt="后台-产品分类"></p>
 <h4>后台-登录页</h4>
-<p><a href="https://geekcode.top/archives/%E5%86%9C%E4%BA%A7%E5%93%81%E8%87%AA%E4%B8%BB%E4%BE%9B%E9%94%80%E5%B0%8F%E7%A8%8B%E5%BA%8F-%E8%AE%BA%E6%96%87?utm_source=github" title="查看完整源码"><img src="images/30.jpg" alt="后台-登录页"></a></p>
+<p><img src="images/30.jpg" alt="后台-登录页"></p>
 <h4>后台-农产品</h4>
-<p><a href="https://geekcode.top/archives/%E5%86%9C%E4%BA%A7%E5%93%81%E8%87%AA%E4%B8%BB%E4%BE%9B%E9%94%80%E5%B0%8F%E7%A8%8B%E5%BA%8F-%E8%AE%BA%E6%96%87?utm_source=github" title="查看完整源码"><img src="images/31.jpg" alt="后台-农产品"></a></p>
+<p><img src="images/31.jpg" alt="后台-农产品"></p>
 <h4>后台-农产品评论</h4>
-<p><a href="https://geekcode.top/archives/%E5%86%9C%E4%BA%A7%E5%93%81%E8%87%AA%E4%B8%BB%E4%BE%9B%E9%94%80%E5%B0%8F%E7%A8%8B%E5%BA%8F-%E8%AE%BA%E6%96%87?utm_source=github" title="查看完整源码"><img src="images/32.jpg" alt="后台-农产品评论"></a></p>
+<p><img src="images/32.jpg" alt="后台-农产品评论"></p>
 <h4>后台-农产品资讯</h4>
-<p><a href="https://geekcode.top/archives/%E5%86%9C%E4%BA%A7%E5%93%81%E8%87%AA%E4%B8%BB%E4%BE%9B%E9%94%80%E5%B0%8F%E7%A8%8B%E5%BA%8F-%E8%AE%BA%E6%96%87?utm_source=github" title="查看完整源码"><img src="images/33.jpg" alt="后台-农产品资讯"></a></p>
+<p><img src="images/33.jpg" alt="后台-农产品资讯"></p>
 <h4>后台-农户</h4>
-<p><a href="https://geekcode.top/archives/%E5%86%9C%E4%BA%A7%E5%93%81%E8%87%AA%E4%B8%BB%E4%BE%9B%E9%94%80%E5%B0%8F%E7%A8%8B%E5%BA%8F-%E8%AE%BA%E6%96%87?utm_source=github" title="查看完整源码"><img src="images/34.jpg" alt="后台-农户"></a></p>
+<p><img src="images/34.jpg" alt="后台-农户"></p>
 <h4>后台首页</h4>
-<p><a href="https://geekcode.top/archives/%E5%86%9C%E4%BA%A7%E5%93%81%E8%87%AA%E4%B8%BB%E4%BE%9B%E9%94%80%E5%B0%8F%E7%A8%8B%E5%BA%8F-%E8%AE%BA%E6%96%87?utm_source=github" title="查看完整源码"><img src="images/35.jpg" alt="后台首页"></a></p>
+<p><img src="images/35.jpg" alt="后台首页"></p>
 <h4>后台-咨询信息</h4>
-<p><a href="https://geekcode.top/archives/%E5%86%9C%E4%BA%A7%E5%93%81%E8%87%AA%E4%B8%BB%E4%BE%9B%E9%94%80%E5%B0%8F%E7%A8%8B%E5%BA%8F-%E8%AE%BA%E6%96%87?utm_source=github" title="查看完整源码"><img src="images/36.jpg" alt="后台-咨询信息"></a></p>
+<p><img src="images/36.jpg" alt="后台-咨询信息"></p>
 
 ---
 
@@ -266,9 +265,8 @@
 | 项目 | 说明 |
 | --- | --- |
 | 项目名 | 农产品自主供销小程序--论文 |
-| 运行截图 | 本文 36 张（站点带水印原图，仓库 `images/` 目录） |
-| 完整源码 | [https://geekcode.top/archives/%E5%86%9C%E4%BA%A7%E5%93%81%E8%87%AA%E4%B8%BB%E4%BE%9B%E9%94%80%E5%B0%8F%E7%A8%8B%E5%BA%8F-%E8%AE%BA%E6%96%87?utm_source=github](https://geekcode.top/archives/%E5%86%9C%E4%BA%A7%E5%93%81%E8%87%AA%E4%B8%BB%E4%BE%9B%E9%94%80%E5%B0%8F%E7%A8%8B%E5%BA%8F-%E8%AE%BA%E6%96%87?utm_source=github) |
-| 咨询微信 | **ir9372**（备注：jingpin-yuanma） |
-| 更多项目 | [极客代码 geekcode.top](https://geekcode.top/?utm_source=github) |
+| 运行截图 | 本文 36 张（仓库 `images/` 目录） |
+| 获取源码 | 加微信 **ir9372**（备注：项目名） |
+| 更多项目 | 加微信 **ir9372** 咨询 |
 
 > 需要源码、部署、改配置、跑不起来等问题，加微信 ir9372 沟通，说明项目名即可。
